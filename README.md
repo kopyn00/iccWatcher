@@ -1,6 +1,6 @@
-# TrainWatcher
+# ICC Watcher
 
-TrainWatcher monitors the availability of PKP Intercity train connections and sends notifications (e.g. to Discord) when changes are detected.
+ICC Watcher monitors the availability of PKP Intercity train connections and sends notifications (e.g. to Discord) when changes are detected.
 
 ---
 
